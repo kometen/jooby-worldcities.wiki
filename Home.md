@@ -3,9 +3,11 @@ longitude. Otherwise the initial queries will be slower.
 
 The following GET-request are defined:
 
+```
 http://localhost:8080/cities/:name
 http://localhost:8080/cities/:latitude/:longitude
 http://localhost:8080/cities/:latitude/:longitude/:kilometer
+```
 
 If kilometer is omitted it defaults to 20.
 
